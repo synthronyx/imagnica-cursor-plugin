@@ -1,0 +1,15 @@
+---
+description: Writing or editing Imagnica XML-lite act scripts, or iterating on a rendered film
+globs: ["**/*.xml-lite", "**/acts/**"]
+alwaysApply: false
+---
+
+- One <act> per visual world; ids sequential from 1; max 20 acts; each act 6-60 seconds.
+- Every <n> line needs choreography prose beside it describing the visual.
+- <n> must not contain <, > or &; spell symbols out.
+- Narration language = project language; never Romanised Hindi.
+- On-screen text: short English labels only; never Devanagari picture text; never a brand wordmark (including "Imagnica").
+- No colors/hex, lighting, typography or camera direction in choreography; no invented facts or statistics.
+- Run validate_script (free) until it passes before create_project/submit_script.
+- Sound cues: one <bgm> per film in act 1; at most 3 <sfx> per act, known ids only.
+- Rendering charges credits: check get_usage and get_quote first; renders settle per finished second.

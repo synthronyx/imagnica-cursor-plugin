@@ -1,0 +1,10 @@
+{
+  "name": "imagnica",
+  "displayName": "Imagnica",
+  "version": "1.0.0",
+  "description": "Turn XML-lite act scripts into narrated 2D animated films: write acts with narration, choreography and sound cues; Imagnica voices, animates and renders the final cut.",
+  "author": { "name": "Imagnica", "email": "support@imagnica.com" },
+  "license": "MIT",
+  "keywords": ["video", "animation", "mcp", "text-to-video", "narration", "tts", "storyboard", "explainer"],
+  "logo": "assets/logo.png"
+}
